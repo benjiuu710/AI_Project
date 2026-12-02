@@ -39,6 +39,26 @@ class RecommendationTests(unittest.TestCase):
         ratings = {"Ana": {"A": 5}, "Bruno": {"A": 3, "C": 4}}
         self.assertEqual(recommend_for_user("Ana", ratings=ratings), [("C", 4.0)])
 
+    def test_empty_profile_uses_item_averages(self):
+        ratings = {"Ana": {}, "Bruno": {"C": 4, "A": 2}}
+        self.assertEqual(
+            recommend_for_user("Ana", ratings=ratings),
+            [("C", 4.0), ("A", 2.0)],
+        )
+
+    def test_equal_scores_are_ordered_by_movie_name(self):
+        ratings = {
+            "Ana": {"Seen": 3},
+            "Bruno": {"Seen": 3, "Zulu": 4, "Alpha": 4},
+        }
+        self.assertEqual(
+            recommend_for_user("Ana", ratings=ratings),
+            [("Alpha", 4.0), ("Zulu", 4.0)],
+        )
+
+    def test_limit_returns_only_requested_number_of_recommendations(self):
+        self.assertEqual(len(recommend_for_user("Ana", limit=1)), 1)
+
     def test_unknown_user_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Usuario desconocido"):
             recommend_for_user("No existe")

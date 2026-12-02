@@ -44,7 +44,7 @@ Desde la carpeta del proyecto:
 python -m unittest -v
 ```
 
-Las pruebas cubren la similitud, la selección de películas no vistas, la influencia de vecinos, el valor de respaldo y entradas inválidas.
+Las 11 pruebas cubren la similitud, las recomendaciones no vistas, influencia de vecinos, promedios de respaldo, perfiles vacíos, desempates deterministas, límites de resultados y entradas inválidas.
 
 ## Proceso y evidencia de la actividad
 
