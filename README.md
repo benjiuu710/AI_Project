@@ -52,7 +52,7 @@ Las pruebas cubren la similitud, la selección de películas no vistas, la influ
 - [x] Documentar cómo ejecutar y probar el recomendador.
 - [x] Añadir pruebas automatizadas, `.gitignore` y licencia.
 - [ ] Revisar o generar el código con GitHub Copilot en Visual Studio Code y describir el uso real de la herramienta.
-- [ ] Crear o publicar el repositorio público en GitHub y completar `REPO_URL.txt` con la URL real.
+- [x] Crear el repositorio público en GitHub, subir el proyecto y completar `REPO_URL.txt` con la URL real.
 - [ ] Añadir capturas propias de los pasos en Visual Studio Code y del repositorio publicado; no se incluyen capturas simuladas.
 - [ ] Preparar el documento con la URL y los datos del estudiante para entregarlo en el AAI.
 
