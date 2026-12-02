@@ -53,7 +53,8 @@ Las pruebas cubren la similitud, la selección de películas no vistas, la influ
 - [x] Añadir pruebas automatizadas, `.gitignore` y licencia.
 - [ ] Revisar o generar el código con GitHub Copilot en Visual Studio Code y describir el uso real de la herramienta.
 - [x] Crear el repositorio público en GitHub, subir el proyecto y completar `REPO_URL.txt` con la URL real.
-- [ ] Añadir capturas propias de los pasos en Visual Studio Code y del repositorio publicado; no se incluyen capturas simuladas.
+- [x] Añadir una [captura completa](evidencia/repositorio-publicado.png) y una [captura de los archivos](evidencia/archivos-del-repositorio.png) del repositorio publicado.
+- [ ] Añadir una captura real de la interacción con GitHub Copilot en Visual Studio Code.
 - [ ] Preparar el documento con la URL y los datos del estudiante para entregarlo en el AAI.
 
-Las casillas distinguen el trabajo ya realizado de los pasos que requieren evidencia personal. `REPO_URL.txt` contiene el enlace público; añade tus datos al documento de entrega y súbelo al AAI junto con las capturas requeridas.
+Las casillas distinguen el trabajo ya realizado de los pasos que requieren evidencia personal. `REPO_URL.txt` contiene el enlace público. La captura del repositorio no sustituye la evidencia de Copilot en VS Code. El documento de entrega debe subirse al AAI junto con las capturas requeridas.
