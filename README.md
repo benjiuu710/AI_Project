@@ -2,7 +2,7 @@
 
 Proyecto educativo que sugiere películas según las calificaciones de un pequeño conjunto de usuarios ficticios. Está hecho únicamente con la biblioteca estándar de Python; no requiere instalación de paquetes.
 
-> Este proyecto cubre la parte de código y documentación de la actividad. La autenticación de GitHub, la generación asistida desde la extensión GitHub Copilot, la publicación y las capturas de pantalla deben reflejar acciones reales; no se marcan como realizadas aquí.
+> El proyecto y el repositorio público ya están creados. La generación asistida desde la extensión GitHub Copilot, las capturas de pantalla y la entrega en el AAI deben reflejar acciones reales; no se marcan como realizadas aquí.
 
 ## Requisitos
 
@@ -56,4 +56,4 @@ Las pruebas cubren la similitud, la selección de películas no vistas, la influ
 - [ ] Añadir capturas propias de los pasos en Visual Studio Code y del repositorio publicado; no se incluyen capturas simuladas.
 - [ ] Preparar el documento con la URL y los datos del estudiante para entregarlo en el AAI.
 
-Las casillas distinguen el trabajo local de los pasos de la actividad que requieren una cuenta o evidencia personal. El archivo `REPO_URL.txt` queda como marcador hasta disponer del enlace real.
+Las casillas distinguen el trabajo ya realizado de los pasos que requieren evidencia personal. `REPO_URL.txt` contiene el enlace público; añade tus datos al documento de entrega y súbelo al AAI junto con las capturas requeridas.
