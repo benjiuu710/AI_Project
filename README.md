@@ -14,16 +14,16 @@ Proyecto educativo que sugiere películas según las calificaciones de un peque�
 Abre una terminal en la carpeta del proyecto y ejecuta:
 
 ```text
-python recommender.py
+python recommendation_system.py
 ```
 
 Para elegir un usuario y el número de resultados:
 
 ```text
-python recommender.py --user Bruno --limit 5
+python recommendation_system.py --user Bruno --limit 5
 ```
 
-Los usuarios incluidos son Ana, Bruno, Carla, Diego y Elena. Cada recomendación muestra una puntuación estimada de 1 a 5. Para usar otros datos, edita `RATINGS` en `recommender.py` o pasa un diccionario propio a `recommend_for_user`.
+Los usuarios incluidos son Ana, Bruno, Carla, Diego y Elena. Cada recomendación muestra una puntuación estimada de 1 a 5. Para usar otros datos, edita `RATINGS` en `recommendation_system.py` o pasa un diccionario propio a `recommend_for_user`.
 
 ## Método
 
@@ -48,7 +48,7 @@ Las pruebas cubren la similitud, la selección de películas no vistas, la influ
 
 ## Proceso y evidencia de la actividad
 
-- [x] Crear `recommender.py` con un conjunto sintético de calificaciones.
+- [x] Crear `recommendation_system.py` con un conjunto sintético de calificaciones.
 - [x] Documentar cómo ejecutar y probar el recomendador.
 - [x] Añadir pruebas automatizadas, `.gitignore` y licencia.
 - [ ] Revisar o generar el código con GitHub Copilot en Visual Studio Code y describir el uso real de la herramienta.

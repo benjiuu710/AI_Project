@@ -1,6 +1,6 @@
 ﻿import unittest
 
-from recommender import RATINGS, pearson_similarity, recommend_for_user
+from recommendation_system import RATINGS, pearson_similarity, recommend_for_user
 
 
 class PearsonSimilarityTests(unittest.TestCase):
@@ -51,4 +51,3 @@ class RecommendationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-
